@@ -1,0 +1,8 @@
+{
+    "version":  "0.9.11",
+    "version_code":  32,
+    "notes":  "جديد: حوالات العهد بين الموظفين تظهر مع المصروفات: ما أُضيف لعهدتك ومن أين، وما خُصم منها ولمن.",
+    "apk_arm64":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.11-arm64.apk",
+    "apk_universal":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.11-universal.apk",
+    "published_at":  "2026-12-10T12:49:38Z"
+}
