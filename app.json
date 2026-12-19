@@ -1,0 +1,8 @@
+{
+    "version":  "0.9.19",
+    "version_code":  40,
+    "notes":  "جديد: رادار الفرص (أيقونة الرادار في القائمة): منافسات حكومية مناسبة لنا يلتقطها الوكيل كل 3 ساعات، ومعلومات الجهة كاملة (الهاتف، الواتساب، البريد، الموقع على الخريطة، الأعمال السابقة والمتكررة)، وزر «اطلب من الوكيل» للبحث عن شركات للتواصل، ومتابعة كل فرصة بكتابة ماذا تم الآن.",
+    "apk_arm64":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.19-arm64.apk",
+    "apk_universal":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.19-universal.apk",
+    "published_at":  "2026-12-19T14:15:06Z"
+}
