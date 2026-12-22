@@ -1,0 +1,8 @@
+{
+    "version":  "0.9.26",
+    "version_code":  47,
+    "notes":  "رقم لكل مشروع على بطاقته\n- يظهر رقم المشروع على بطاقته في قائمة المشاريع وفي اختيار المشروع.\n- يمكن البحث عن المشروع برقمه.",
+    "apk_arm64":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.26-arm64.apk",
+    "apk_universal":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.26-universal.apk",
+    "published_at":  "2026-12-22T13:16:03Z"
+}
