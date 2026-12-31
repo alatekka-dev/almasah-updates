@@ -1,0 +1,8 @@
+{
+    "version":  "0.9.34",
+    "version_code":  55,
+    "notes":  "توزيع المصروف على أكثر من مشروع صار أعلى قائمة المشاريع: علّم المشاريع ثم حدّد نصيب كل منها بالمبلغ أو بالنسبة. ويمكن توزيع مصروف محفوظ أو تعديل توزيعه من تفاصيله قبل مراجعة المحاسب.",
+    "apk_arm64":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.34-arm64.apk",
+    "apk_universal":  "https://raw.githubusercontent.com/alatekka-dev/almasah-updates/main/almasah-0.9.34-universal.apk",
+    "published_at":  "2026-12-31T11:43:55Z"
+}
